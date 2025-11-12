@@ -1,0 +1,138 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+h1{
+color:black;
+text-align:center;
+}
+
+body{
+    background-color:rgb(250,239,211);
+}
+header{
+    background:rgb(234,211,133);
+    width:100vw;
+    margin:0;
+    padding:0;
+    border:1px solid rgb(255,255,255);
+    border-bottom-left-radius:1rem;
+    border-bottom-right-radius:1rem;
+
+}
+main{
+    background-color:rgb(244,232,193);
+    width:60em;
+    margin-left:auto;
+    margin-right:auto;
+    padding:0px;
+    margin-top:0;
+    border:thin solid rgb(255,255,255);
+    border-radius:1rem;
+
+}
+header p{
+color:rgb(244,232,193);
+margin:0;
+padding:0;
+}
+
+.blogPart p{
+    border:1px solid rgb(255,255,255);
+    margin-top:1rem;
+    margin-bottom:1rem;
+    padding:1rem;
+    width:50rem;
+    margin-left:auto;
+    margin-right:auto;
+    border-radius:1rem;
+    position:relative;
+    z-index:1;
+    background:rgba(240,222,168,0.8);
+
+}
+
+.blogImg{
+    display:block;
+    border:1px solid rgb(255,255,255);
+    border-radius:1rem;
+    margin-left:auto;
+    margin-right:auto;
+    position:sticky;
+    top:0rem;
+    z-index:0;
+    width:50rem;
+}
+
+.ingredients{
+    width:50rem;
+    margin-left:auto;
+    margin-right:auto;
+    line-height:1.5;
+
+}
+.ingredients ul{
+    
+
+}
+.mainIngredients{
+    border:1px solid rgb(255,255,255);
+    border-radius:1rem;
+    padding:1rem;
+    background:rgb(240,222,168);
+    margin-bottom:1rem;
+}
+
+.optionalIngredients{
+    border:1px solid rgb(255,255,255);
+    border-radius:1rem;
+    padding:1rem;
+    background:rgb(240,222,168);
+}
+
+.asterisk{
+    font-size:smaller;
+}
+
+.method{
+    width:50rem;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.methodImg{
+display:block;
+    border:1px solid rgb(255,255,255);
+    border-radius:1rem;
+    margin-left:auto;
+    margin-right:25rem;
+    width:30rem;
+}
+.method li{
+    border:1px solid rgb(255,255,255);
+    border-radius:1rem;
+    padding:1rem;
+    margin-top:1rem;
+    margin-bottom:1rem;
+    background:rgb(240,222,168);
+}
+.method ol{
+    list-style-position:inside;
+}
+
+footer{
+background:rgb(43,31,15);
+    border-top-left-radius:1rem;
+    border-top-right-radius:1rem;
+    ;
+
+}
+.footer_text{
+color:rgb(244,232,193);
+}
+.spacing{
+color:rgb(43,31,15);
+}
+
